@@ -1,0 +1,93 @@
+<mxfile host="Electron">
+  <diagram id="pilot-iaas" name="Page-1">
+    <mxGraphModel dx="940" dy="681" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1610" pageHeight="940" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=4;fontSize=30;fontColor=#19384B;pointerEvents=0;" value="&lt;b&gt;Инфраструктура пилотного стенда&lt;/b&gt;" vertex="1">
+          <mxGeometry height="52" width="1490" x="45" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=4;fontSize=16;fontColor=#19384B;pointerEvents=0;" value="Этап Э2 дорожной карты · Yandex Cloud · Зона доступности ru-central1-a" vertex="1">
+          <mxGeometry height="35" width="1490" x="45" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="tf-frame" parent="1" style="rounded=1;arcSize=5;html=1;align=left;verticalAlign=top;spacingLeft=15;spacingTop=10;fillColor=#FAFCFE;strokeColor=#7D9AB1;dashed=1;fontColor=#19384B;fontSize=19;pointerEvents=0;" value="&lt;b&gt;Ресурсы под управлением Terraform&lt;/b&gt;" vertex="1">
+          <mxGeometry height="750" width="1000" x="335" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="vpc" parent="1" style="rounded=1;arcSize=5;html=1;align=left;verticalAlign=top;spacingLeft=15;spacingTop=10;fillColor=#F2F7FC;strokeColor=#92ACC1;dashed=1;fontColor=#19384B;fontSize=19;pointerEvents=0;" value="&lt;b&gt;VPC стенда · 10.68.0.0/16&lt;/b&gt;" vertex="1">
+          <mxGeometry height="482" width="950" x="360" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="sub-app" parent="1" style="rounded=1;arcSize=5;html=1;align=left;verticalAlign=top;spacingLeft=15;spacingTop=10;fillColor=#FAFCFE;strokeColor=#92ACC1;dashed=1;fontColor=#19384B;fontSize=19;pointerEvents=0;" value="&lt;b&gt;Частная подсеть app · 10.68.10.0/24&lt;/b&gt;" vertex="1">
+          <mxGeometry height="268" width="382" x="390" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="sub-data" parent="1" style="rounded=1;arcSize=5;html=1;align=left;verticalAlign=top;spacingLeft=15;spacingTop=10;fillColor=#FAFCFE;strokeColor=#92ACC1;dashed=1;fontColor=#19384B;fontSize=19;pointerEvents=0;" value="&lt;b&gt;Подсеть data · 10.68.20.0/24&lt;/b&gt;" vertex="1">
+          <mxGeometry height="145" width="388" x="890" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="prerequisites" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#FFF1DB;strokeColor=#896035;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Подготовка вручную&lt;/b&gt;&lt;br&gt;Каталог, биллинг и квоты&lt;br&gt;Права и открытый ключ SSH" vertex="1">
+          <mxGeometry height="88" width="246" x="20" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#FFF1DB;strokeColor=#896035;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Терминал на Mac&lt;/b&gt;&lt;br&gt;Yandex Cloud CLI&lt;br&gt;Вывод последовательного порта" vertex="1">
+          <mxGeometry height="94" width="246" x="20" y="603" as="geometry" />
+        </mxCell>
+        <mxCell id="internet" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#EEF2F4;strokeColor=#768793;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Репозиторий Ubuntu&lt;/b&gt;&lt;br&gt;Контрольный запрос&lt;br&gt;по HTTPS" vertex="1">
+          <mxGeometry height="86" width="187" x="1381" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="nat" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#E5F0F9;strokeColor=#456F91;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Управляемый NAT-шлюз&lt;/b&gt;&lt;br&gt;Исходящий доступ для двух подсетей" vertex="1">
+          <mxGeometry height="86" width="310" x="967" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="route" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#E5F0F9;strokeColor=#456F91;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Таблица маршрутов&lt;/b&gt;&lt;br&gt;0.0.0.0/0 → NAT-шлюз" vertex="1">
+          <mxGeometry height="74" width="290" x="877" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="common" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#E5F0F9;strokeColor=#456F91;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Общая группа безопасности&lt;/b&gt;&lt;br&gt;Исходящие HTTPS, DNS и метаданные&lt;br&gt;SSH из доверенной частной сети" vertex="1">
+          <mxGeometry height="74" width="346" x="401" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="app-sg" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#E5F0F9;strokeColor=#456F91;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Группа приложения&lt;/b&gt;&lt;br&gt;Вход TCP 443 из доверенной сети" vertex="1">
+          <mxGeometry height="52" width="322" x="420" y="517" as="geometry" />
+        </mxCell>
+        <mxCell id="data-sg" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#E5F0F9;strokeColor=#456F91;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Группа данных в резерве&lt;/b&gt;&lt;br&gt;TCP 5432 и 8443 от группы app" vertex="1">
+          <mxGeometry height="52" width="326" x="921" y="517" as="geometry" />
+        </mxCell>
+        <mxCell id="app-vm" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#E5F0F9;strokeColor=#456F91;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;ВМ app · Ubuntu 24.04&lt;/b&gt;&lt;br&gt;2 vCPU · 4 ГиБ · HDD 20 ГиБ&lt;br&gt;Частный IPv4&lt;br&gt;cloud-init проверяет NAT и SSD" vertex="1">
+          <mxGeometry height="100" width="322" x="420" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="data-disk" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=6;fillColor=#E5F0F9;strokeColor=#456F91;strokeWidth=1.5;fontColor=#19384B;fontSize=15;" value="&lt;b&gt;Диск данных · pilot-data&lt;/b&gt;&lt;br&gt;Сетевой SSD 10 ГиБ" vertex="1">
+          <mxGeometry height="58" width="302" x="430" y="794" as="geometry" />
+        </mxCell>
+        <mxCell id="project" edge="1" parent="1" source="prerequisites" style="endArrow=block;endFill=1;html=1;strokeWidth=1.45;strokeColor=#896035;fontColor=#896035;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.002;entryY=0.102;dashed=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="tf-frame" value="">
+          <mxGeometry relative="1" x="-0.0732" as="geometry" />
+        </mxCell>
+        <mxCell id="gateway" edge="1" parent="1" source="route" style="edgeStyle=segmentEdgeStyle;endArrow=block;endFill=1;html=1;strokeWidth=1.45;strokeColor=#456F91;fontColor=#456F91;fontSize=13;labelBackgroundColor=default;exitX=0.5;exitY=0;entryX=0.5;entryY=1;dashed=0;defaultLabelBackgroundColor=page;" target="nat" value="Маршрут по умолчанию">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1022" y="299" />
+              <mxPoint x="1122" y="299" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="outgoing" edge="1" parent="1" source="nat" style="edgeStyle=segmentEdgeStyle;endArrow=block;endFill=1;html=1;strokeWidth=1.45;strokeColor=#456F91;fontColor=#456F91;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;" target="internet" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="app-route" edge="1" parent="1" source="sub-app" style="edgeStyle=segmentEdgeStyle;endArrow=block;endFill=1;html=1;strokeWidth=1.45;strokeColor=#456F91;fontColor=#456F91;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.68;exitY=0;entryX=0;entryY=0.68;dashed=0;" target="route" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="435" />
+              <mxPoint x="820" y="435" />
+              <mxPoint x="820" y="384" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data-route" edge="1" parent="1" source="sub-data" style="endArrow=block;endFill=1;html=1;strokeWidth=1.45;strokeColor=#456F91;fontColor=#456F91;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.713;entryY=0.98;dashed=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="route" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="clients-to-app" edge="1" parent="1" source="users" style="endArrow=block;endFill=1;html=1;strokeWidth=1.45;strokeColor=#896035;fontColor=#896035;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;exitDx=0;exitDy=0;" target="app-vm" value="Через API">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="disk-attachment" edge="1" parent="1" source="data-disk" style="endArrow=block;endFill=1;html=1;strokeWidth=1.45;strokeColor=#456F91;fontColor=#456F91;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="app-vm" value="Подключение SSD">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="notes" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=4;fontSize=13;fontColor=#19384B;pointerEvents=0;" value="В VPC сохранены восемь ранее созданных сетевых ресурсов.&lt;br&gt;Подсеть data зарезервирована для уровня данных." vertex="1">
+          <mxGeometry height="60" width="408" x="875" y="625" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
